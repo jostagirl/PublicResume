@@ -32,9 +32,7 @@ IoT Product Manager & Technical Systems Leader with 13+ years of experience stee
 - Evaluating sales-requested sensors for technical viability, datalogger compatibility, and SDI-12 communication prior to product/catalog commitment.
 - Streamlined cross-team handoffs via Agile stage workflows in Jira and built standardized product documentation, release notes, and AI-assisted prototypes to accelerate internal training and reduce customer deployment errors.
 
-
 **Advanced Environmental Monitoring (AEM) -** ***Integration Specialist (Technical Product and Sustainment Lead)***  
-*Union Park Capital Portfolio Company*  
 ***Hybrid / Remote in Nevada City, CA | Oct 2023 – Dec 2025***
 
 - Acted as the core product and technical escalation authority for legacy municipal IoT flood-warning infrastructure, driving reliability enhancements and user trust across distributed telemetry ecosystems.
