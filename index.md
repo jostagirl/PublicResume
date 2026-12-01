@@ -3,79 +3,64 @@ title: Anna Bellizzi | Resume
 ---
 <h2>Anna Bellizzi</h2>
 
-<strong>Hardware-Software Systems Integration Specialist</strong><br/>
-*Nevada City, CA*<br/>
+<strong>IoT Product Manager & Technical Systems Leader</strong><br/>
+Nevada City, CA<br/>
 <a href="https://www.linkedin.com/in/anna-bellizzi/">linkedin.com/in/anna-bellizzi</a> | Anna.L.Bellizzi@gmail.com | 415-203-7508
 
-<div class="resume-updated-sticky"><b>Updated January 2026</b></div>
+<div class="resume-updated-sticky"><b>Updated November 2026</b></div>
 
 ---
 
-<strong>SUMMARY</strong>  
-
-Systems integration specialist with 13+ years of experience working on complex, long-lived technical systems where reliability, data integrity, and trust in system outputs matter. My work often supports product readiness from pre-deployment validation through customer-facing issue resolution.
-
-My background spans hardware, software, communications, and data, and I am often brought in when systems require careful coordination or structured troubleshooting across technical and operational boundaries.
-
-In addition to technical execution, I have frequently supported operational and executive decision-making by providing systems context, risk assessment, and practical guidance during process changes and technology transitions.
-
-I specialize in understanding full system context, identifying where assumptions or configurations break down in practice, and seeing issues through to clear resolution. I am most effective in environments where systems have evolved organically and teams value clarity, follow-through, and thoughtful system stewardship over time.
+#### PROFESSIONAL SUMMARY
+IoT Product Manager & Technical Systems Leader with 13+ years of experience steering the full product lifecycle of distributed hardware-software ecosystems, edge telemetry devices, and utility/municipal monitoring platforms. Proven track record translating customer and field needs into Product & Deployment Requirements, leading New Product Introduction (NPI) release gates, governing product configurations, and managing sustainment across R&D, manufacturing, and field teams.
 
 ---
 
-<strong>CORE STRENGTHS</strong>  
-- Systems integration across hardware, software, networking, and data
-- System-level troubleshooting and root cause analysis
-- Pre-deployment configuration, validation, and readiness verification
-- Telemetry, IoT, and distributed device systems
-- Field-to-cloud data flows and data integrity
-- Technical documentation, procedures, and repeatable workflows
-- Cross-functional collaboration with engineering, operations, and customers
+#### CORE COMPETENCIES & PRODUCT SKILLS
+<b>Product Lifecycle & Governance:</b> Product & Deployment Requirements, New Product Introduction (NPI), Sustainment & Configuration Management, Release Notes & Customer Communications, Feature Prioritization  
+<b>Cross-Functional & Commercial Alignment:</b> R&D, Manufacturing & Field Deployment Alignment; Customer & Stakeholder Discovery; Technical Enablement & Training Alignment  
+<b>Domain & Tooling:</b> IoT & Connected Telemetry Ecosystems; Data-Driven Analysis and Agile Workflows (Python, SQL, Jira, Confluence, MS Office)  
 
 ---
 
-<strong>PROFESSIONAL EXPERIENCE</strong>  
+#### PROFESSIONAL EXPERIENCE
+**Western Weather Group -** ***Environmental Systems Engineer - R&D***  
+***Remote: Nevada City, CA / Chico, CA | May 2026 – Present***
 
-**Advanced Environmental Monitoring (AEM) -** ***Integration Specialist (HSE SME)***  
-*Parent company of High Sierra Electronics*  
-***Hybrid / Remote in Nevada City | Oct 2023 – Dec 2025*** 
+- Owning release governance, deliverables, and Out-of-Box Experience (OOBE) validation workflows for connected environmental telemetry and datalogger platforms serving utility, agricultural, and municipal customers.
+- Driving operational readiness for cellular device Remote Management Software (RMS) platform adoption and fleet management while establishing a parallel management path to mitigate potential infrastructure delays ahead of RMS launch.
+- Evaluating sales-requested sensors for technical viability, datalogger compatibility, and SDI-12 communication prior to product/catalog commitment.
+- Streamlined cross-team handoffs via Agile stage workflows in Jira and built standardized product documentation, release notes, and AI-assisted prototypes to accelerate internal training and reduce customer deployment errors.
 
-Served as a system-level subject matter expert supporting continuity of complex hardware, software, and data systems following the acquisition of High Sierra Electronics, with a focus on maintaining product reliability and operational continuity.
+**Advanced Environmental Monitoring (AEM) -** ***Integration Specialist (Technical Product and Sustainment Lead)***  
+***Hybrid / Remote in Nevada City, CA | Oct 2023 – Dec 2025***
 
-Provided structured troubleshooting, analysis, and coordination across legacy products, data services, and operational workflows during organizational transition. Focused on preserving reliability, data integrity, and institutional system knowledge while supporting engineering, operations, and customer-facing teams.
+- Acted as the core product and technical escalation authority for legacy municipal IoT flood-warning infrastructure, driving reliability enhancements and user trust across distributed telemetry ecosystems.
+- Spearheaded the lifecycle recovery for a 300+ site municipal IoT flood-warning network operating at 30% capacity, raising operability to 70% via telemetry analysis, configuration audits, and targeted field remediation.
+- Authored structured deployment roadmaps, diagnostic punchlists, and configuration standards to guide remote field engineering crews and streamline site-activation workflows.
+- Spearheaded predictive maintenance and component lifecycle forecasting utilizing historical system telemetry trends to optimize hardware replacement schedules and minimize unnecessary field dispatches.
+- Enforced configuration governance to curb drift, template divergence, and technical debt across hardware generations, partnering across engineering, manufacturing test, and deployment teams to govern product configuration documents and acting as a final cross-layer release gate prior to shipment.
 
-**High Sierra Electronics, Inc. -** ***Systems Integration Specialist (Technical Lead)***  
-***Grass Valley, CA | May 2017 – Oct 2023***  
 
-Led system-level integration and troubleshooting for automated environmental monitoring systems spanning hardware, firmware, software platforms, and data services.
+**High Sierra Electronics, Inc. -** ***Systems Integration Specialist (Technical Product Lead)***  
+***Grass Valley, CA | May 2017 – Oct 2023***
 
-Diagnosed complex issues across sensor networks, communications, data pipelines, and customer-facing outputs. Developed validation workflows, test procedures, and quality standards to support reliable deployment, production consistency, and long-term system performance.
+- Directed the end-to-end architecture, configuration standards, and reporting cadences (timed, event-driven, command-driven) for distributed flooded roadway system controller hierarchies across multiple high-stakes municipal monitoring contracts.
+- Owned the hardware refresh and feature integration initiative for a next-generation IoT camera add-on product, collaborating with senior engineering oversight to define replacement criteria and update controller programming specifications.
+- Maintained formal product documentation, release artifacts, and test protocols under strict document control compliance standards.
+- Administered the Return Merchandise Authorization (RMA) lifecycle program, leveraging hands-on failure analysis of deployed field instrumentation to feed actionable insights back into product design and engineering teams.
 
-Worked directly with customers, engineering, and commercial teams to align technical solutions with operational needs and ensure consistent system behavior in production environments.
 
-Supported operational and leadership teams through system and process changes, including product support workflows, internal system transitions, and infrastructure updates, by providing technical analysis, risk assessment, and implementation guidance.
-
-**High Sierra Electronics, Inc. -** ***Data Services Technician***  
+**High Sierra Electronics, Inc. -** ***Data Services Technician & Platform Product Administrator***  
 ***Grass Valley, CA | Sep 2012 – May 2017***
 
-Supported data acquisition, hosting, and monitoring systems for large-scale environmental sensor deployments.
-
-Provided hands-on troubleshooting across data services, internal systems, and customer-facing platforms, building a strong foundation in system reliability, failure analysis, and operational support.
-
----
-
-#### EDUCATION
-**B.S., Computer Science** — California State University, Monterey Bay 2023  
-**Mechatronics Certificate** — Sierra College 2017  
-**Electro-Mechanical Skills Certificate** — Sierra College 2012  
-**B.A., Journalism** — Hawaii Pacific University 2003
-
-<u><b>Best Overall Capstone — CSU Monterey Bay Computer Science Degree Program</b></u>
-Recognized for developing a PTZ camera integrated system, including system validation and deployment readiness, supporting emergency road safety and public works monitoring.
+- Owned platform administration, alarm/notification workflows, and customer-driven enhancements for mission-critical flood-monitoring software.
+- Partnered directly with enterprise and municipal customers to translate telemetry feedback into product enhancements, troubleshoot station behavior, and validate system performance.
+- Managed critical internal infrastructure migrations, including firewall configuration, network routing, ISP transitions, and deployment of Google Workspace collaboration tools.
 
 ---
-<strong>ADDITIONAL INFORMATION</strong>  
-- Demonstrated aptitude for learning new technologies and applying them effectively   
-- Strong record of working across technical and operational boundaries in ambiguous environments
-- Known for calm, methodical problem-solving and clear technical communication
-- Comfortable supporting long-lived systems where ownership and context evolve over time
+
+#### EDUCATION & CERTIFICATIONS
+**B.S., Computer Science** - California State University, Monterey Bay  
+**B.A., Journalism** - Hawaii Pacific University  
+**Certificates: Mechatronics & Electro-Mechanical Skills** - Sierra College
