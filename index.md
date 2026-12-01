@@ -17,7 +17,7 @@ IoT Product Manager & Technical Systems Leader with 13+ years of experience stee
 ---
 
 #### CORE COMPETENCIES & PRODUCT SKILLS
-<b>Product Lifecycle & Governance:</b> Product & Deployment Requirements, New Product Introduction (NPI), Sustainment & Configuration Management, Release Notes & Customer Communications, Feature Prioritization  
+<b>Product Lifecycle & Governance:</b> Product & Deployment Requirements, NPI, Sustainment & Configuration Management, Release Notes & Customer Communications, Feature Prioritization  
 <b>Cross-Functional & Commercial Alignment:</b> R&D, Manufacturing & Field Deployment Alignment; Customer & Stakeholder Discovery; Technical Enablement & Training Alignment  
 <b>Domain & Tooling:</b> IoT & Connected Telemetry Ecosystems; Data-Driven Analysis and Agile Workflows (Python, SQL, Jira, Confluence, MS Office)  
 
@@ -29,7 +29,7 @@ IoT Product Manager & Technical Systems Leader with 13+ years of experience stee
 
 - Owning release governance, deliverables, and Out-of-Box Experience (OOBE) validation workflows for connected environmental telemetry and datalogger platforms serving utility, agricultural, and municipal customers.
 - Driving operational readiness for cellular device Remote Management Software (RMS) platform adoption and fleet management while establishing a parallel management path to mitigate potential infrastructure delays ahead of RMS launch.
-- Evaluating sales-requested sensors for technical viability, datalogger compatibility, and SDI-12 communication prior to product/catalog commitment.
+- Designed a standardized technical feasibility checklist and formal reporting framework to evaluate vendor hardware and sensors for spec-sheet compliance, power/protocol compatibility, and runtime stability, informing leadership and sales go/no-go decisions prior to engineering intake.
 - Streamlined cross-team handoffs via Agile stage workflows in Jira and built standardized product documentation, release notes, and AI-assisted prototypes to accelerate internal training and reduce customer deployment errors.
 
 **Advanced Environmental Monitoring (AEM) -** ***Integration Specialist (Technical Product and Sustainment Lead)***  
