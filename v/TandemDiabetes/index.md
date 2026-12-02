@@ -31,7 +31,7 @@ IoT Product Manager & Technical Systems Leader with 13+ years of experience stee
 - Designed a standardized technical feasibility checklist and formal reporting framework to evaluate vendor hardware and sensors for spec sheet compliance, power and protocol compatibility, and runtime stability, informing leadership and sales go/no-go decisions prior to engineering intake.
 - Streamlining cross-team handoffs via Agile stage workflows in Jira and Confluence, building standardized product documentation and release notes, and prototyping AI tools to accelerate internal training and reduce customer deployment errors.
 
-**Advanced Environmental Monitoring (AEM) -** ***Integration Specialist (Technical Product and Sustainment Lead)***  
+**Advanced Environmental Monitoring (AEM) -** ***Integration Specialist (Technical Product & Sustainment Lead)***  
 ***Hybrid / Remote in Nevada City, CA | Oct 2023 – Dec 2025***
 
 - Acted as the core product and technical escalation authority for legacy municipal IoT flood warning infrastructure, driving reliability enhancements and user trust across distributed telemetry ecosystems.
