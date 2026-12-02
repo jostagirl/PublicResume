@@ -4,8 +4,7 @@ title: Anna Bellizzi | Resume
 <h2>Anna Bellizzi</h2>
 
 <strong>Customer Implementation & Technical Systems Specialist</strong><br/>
-Nevada City, CA<br/>
-<a href="https://www.linkedin.com/in/anna-bellizzi/">linkedin.com/in/anna-bellizzi</a> | Anna.L.Bellizzi@gmail.com | 415-203-7508
+<a href="https://www.linkedin.com/in/anna-bellizzi/">linkedin.com/in/anna-bellizzi</a> | Anna.L.Bellizzi@gmail.com | 415-203-7508 | Nevada City, CA<br/>
 
 <div class="resume-updated-sticky"><b>Updated November 2026</b></div>
 
