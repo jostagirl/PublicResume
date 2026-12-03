@@ -4,8 +4,7 @@ title: Anna Bellizzi | Resume
 <h2>Anna Bellizzi</h2>
 
 <strong>Technical Program Manager & IoT Systems Leader</strong><br/>
-Nevada City, CA<br/>
-<a href="https://www.linkedin.com/in/anna-bellizzi/">linkedin.com/in/anna-bellizzi</a> | Anna.L.Bellizzi@gmail.com | 415-203-7508
+<a href="https://www.linkedin.com/in/anna-bellizzi/">linkedin.com/in/anna-bellizzi</a> | Anna.L.Bellizzi@gmail.com | 415-203-7508 | Nevada City, CA<br/>
 
 <div class="resume-updated-sticky"><b>Updated December 2026</b></div>
 
@@ -36,10 +35,10 @@ Technical Program Manager & IoT Systems Leader with 13+ years of experience stee
 ***Hybrid / Remote in Nevada City, CA | Oct 2023 – Dec 2025***
 
 - Acted as the core product and technical escalation authority for legacy municipal IoT flood warning infrastructure, driving reliability enhancements and user trust across distributed telemetry ecosystems.
-- Spearheaded the lifecycle recovery for a 300+ site municipal IoT flood warning network operating at 30% capacity, raising operability to 70% via telemetry analysis, configuration audits, and targeted field remediation.
+- Spearheaded lifecycle recovery for a 300+ site municipal IoT flood warning network, raising operability from 30% to 70% through telemetry audits and targeted field remediation.
 - Authored structured deployment roadmaps, diagnostic punchlists, and configuration standards to guide remote field engineering crews and streamline site activation workflows.
 - Drove predictive maintenance and component lifecycle forecasting utilizing historical system telemetry trends to optimize hardware replacement schedules and minimize unnecessary field dispatches.
-- Enforced configuration governance to curb drift, template divergence, and technical debt across hardware generations, partnering across engineering, manufacturing test, and deployment teams to govern product configuration documents and acting as a final cross-layer release gate prior to shipment.
+- Enforced configuration governance across hardware generations to prevent drift and technical debt, partnering across engineering, manufacturing test, and deployment teams as a final release gate prior to shipment.
 
 
 **High Sierra Electronics, Inc. -** ***Systems Integration Specialist (Technical Product Lead)***  
@@ -62,7 +61,7 @@ Technical Program Manager & IoT Systems Leader with 13+ years of experience stee
 
 #### INDEPENDENT PROJECTS
 **Python RAG Prototype | 2026**  
-Built a Retrieval-Augmented Generation (RAG) prototype in Python—implementing tokenization, embedding ranking, and context retrieval—to inspect LLM behavior under the hood. Grounded my AI workflow design in the core distinction between probabilistic outputs and deterministic systems, directly shaping how I govern accuracy, validation, and risk in AI-assisted tools.
+Built a RAG prototype in Python, implementing tokenization, embedding ranking, and context retrieval to inspect LLM behavior under the hood. Grounded my AI workflow design in the core distinction between probabilistic outputs and deterministic systems, directly shaping how I govern accuracy, validation, and risk in AI-assisted tools.
 
 ---
 
