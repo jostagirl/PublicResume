@@ -3,7 +3,7 @@ title: Anna Bellizzi | Resume
 ---
 <h2>Anna Bellizzi</h2>
 
-<strong>Technical Program Manager & IoT Systems Leader</strong><br/>
+<strong>Technical Program Manager and IoT Systems Leader</strong><br/>
 <a href="https://www.linkedin.com/in/anna-bellizzi/">linkedin.com/in/anna-bellizzi</a> | Anna.L.Bellizzi@gmail.com | 415-203-7508 | Nevada City, CA<br/>
 
 <div class="resume-updated-sticky"><b>Updated December 2026</b></div>
@@ -11,14 +11,14 @@ title: Anna Bellizzi | Resume
 ---
 
 #### PROFESSIONAL SUMMARY
-Technical Program Manager & IoT Systems Leader with 13+ years of experience steering the full product lifecycle of distributed hardware-software ecosystems, edge telemetry devices, and utility/municipal monitoring platforms. Proven track record driving multi-site customer deployments, translating field and stakeholder needs into Product & Deployment Requirements, leading New Product Introduction release gates, and building repeatable operating rhythms across R&D, manufacturing, and field teams.
+Technical Program Manager and IoT Systems Leader with 13+ years of experience steering the full product lifecycle of distributed hardware-software ecosystems, edge telemetry devices, and utility/municipal monitoring platforms. Proven track record driving multi-site customer deployments, translating field needs into Product and Deployment Requirements, leading New Product Introduction release gates, and building repeatable operating rhythms across R&D, manufacturing, and field teams.
 
 ---
 
-#### CORE COMPETENCIES & PRODUCT SKILLS
-<b>Product Lifecycle & Governance:</b> Product & Deployment Requirements, NPI, Sustainment & Configuration Management, Release Notes & Customer Communications, Feature Prioritization  
-<b>Cross-Functional & Delivery Alignment:</b> R&D, Manufacturing & Field Deployment Alignment; Multi-Site Customer Rollouts; Technical Enablement & Training Alignment  
-<b>Domain & Tooling:</b> IoT & Distributed Telemetry Ecosystems; Cloud/Web Software & SDLC; AI-Assisted Documentation & Prototyping; Agile & Waterfall Workflows (Python, SQL, Jira, Confluence, MS Office)  
+#### CORE COMPETENCIES AND PRODUCT SKILLS
+<b>Lifecycle and Governance:</b> Product and Deployment Requirements, NPI, Sustainment and Configuration Management, Release Notes, Feature Prioritization  
+<b>Cross-Functional Alignment:</b> R&D, Manufacturing, and Field Deployment Alignment; Multi-Site Rollouts; Technical Enablement and Training  
+<b>Domain and Tooling:</b> IoT and Distributed Telemetry; AI-Assisted Documentation and Prototyping; Agile and Waterfall Workflows (Python, SQL, Jira, Confluence, MS Office)  
 
 ---
 
@@ -29,7 +29,7 @@ Technical Program Manager & IoT Systems Leader with 13+ years of experience stee
 - Owning release governance, deliverables, and Out-of-Box Experience validation workflows for connected environmental telemetry and datalogger platforms serving utility, agricultural, and municipal customers.
 - Driving operational readiness for cellular device Remote Management Software platform adoption and fleet management while establishing a parallel management path to mitigate potential infrastructure delays ahead of RMS launch.
 - Designed a standardized technical feasibility checklist and formal reporting framework to evaluate vendor hardware and sensors for spec sheet compliance, power and protocol compatibility, and runtime stability, informing leadership and sales go/no-go decisions prior to engineering intake.
-- Streamlining cross-team handoffs via Agile stage workflows in Jira and building standardized product documentation, release notes, and using AI to prototype tools to accelerate internal training and reduce customer deployment errors.
+- Streamlining cross-team handoffs via Agile stage workflows in Jira and building standardized product documentation, release notes, and AI-prototyped tools to accelerate internal training and reduce customer deployment errors.
 
 **Advanced Environmental Monitoring (AEM) -** ***Integration Specialist (Technical Product and Sustainment Lead)***  
 ***Hybrid / Remote in Nevada City, CA | Oct 2023 – Dec 2025***
@@ -40,22 +40,20 @@ Technical Program Manager & IoT Systems Leader with 13+ years of experience stee
 - Drove predictive maintenance and component lifecycle forecasting utilizing historical system telemetry trends to optimize hardware replacement schedules and minimize unnecessary field dispatches.
 - Enforced configuration governance across hardware generations to prevent drift and technical debt, partnering across engineering, manufacturing test, and deployment teams as a final release gate prior to shipment.
 
-
 **High Sierra Electronics, Inc. -** ***Systems Integration Specialist (Technical Product Lead)***  
 ***Grass Valley, CA | May 2017 – Oct 2023***
 
-- Directed the end-to-end architecture, configuration standards, and reporting cadences (timed, event-driven, command-driven) for distributed flooded roadway system controller hierarchies across multiple high-stakes municipal monitoring contracts.
-- Owned the hardware refresh and feature integration initiative for a next-generation IoT camera add-on product, collaborating with senior engineering oversight to define replacement criteria and update controller programming specifications.
+- Directed end-to-end architecture, configuration standards, and reporting cadences (timed, event-driven, command-driven) for distributed flooded roadway system controller hierarchies across high-stakes municipal monitoring contracts.
+- Owned the hardware refresh and feature integration initiative for a next-generation IoT camera add-on product, collaborating with senior engineering to define replacement criteria and update controller specifications.
 - Maintained formal product documentation, release artifacts, and test protocols under strict document control compliance standards.
-- Administered the Return Merchandise Authorization lifecycle program, leveraging hands-on failure analysis of deployed field instrumentation to feed actionable insights back into product design and engineering teams.
+- Administered the Return Merchandise Authorization lifecycle program, leveraging failure analysis of deployed field instrumentation to feed actionable insights back into product design and engineering.
 
-
-**High Sierra Electronics, Inc. -** ***Data Services Technician & Platform Product Administrator***  
+**High Sierra Electronics, Inc. -** ***Data Services Technician and Platform Product Administrator***  
 ***Grass Valley, CA | Sep 2012 – May 2017***
 
-- Owned platform administration, alarm notification workflows, and customer driven enhancements for mission critical flood monitoring software.
+- Owned platform administration, alarm notification workflows, and customer-driven enhancements for mission-critical flood monitoring software.
 - Partnered directly with enterprise and municipal customers to translate telemetry feedback into product enhancements, troubleshoot station behavior, and validate system performance.
-- Managed critical internal infrastructure migrations, including firewall configuration, network routing, ISP transitions, and deployment and migration of enterprise business platforms.
+- Managed critical internal infrastructure migrations, including firewall configuration, network routing, ISP transitions, and enterprise platform rollouts.
 
 ---
 
@@ -65,7 +63,7 @@ Built a RAG prototype in Python, implementing tokenization, embedding ranking, a
 
 ---
 
-#### EDUCATION & CERTIFICATIONS
+#### EDUCATION AND CERTIFICATIONS
 **B.S., Computer Science** - California State University, Monterey Bay  
 **B.A., Journalism** - Hawaii Pacific University  
-**Certificates: Mechatronics & Electro-Mechanical Skills** - Sierra College
+**Certificates: Mechatronics and Electro-Mechanical Skills** - Sierra College
