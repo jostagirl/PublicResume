@@ -26,12 +26,12 @@ Technical Program Manager and IoT Systems Leader with 13+ years of experience st
 **Western Weather Group -** ***Environmental Systems Engineer - R&D***  
 ***Remote: Nevada City, CA / Chico, CA | May 2026 – Present***
 
-- Owning release governance, deliverables, and Out-of-Box Experience validation workflows for connected environmental telemetry and datalogger platforms serving utility, agricultural, and municipal customers.
+- Owning release governance, deliverables, and Out-of-Box Experience validation workflows for connected environmental telemetry systems serving utility, agricultural, and municipal customers.
 - Driving operational readiness for cellular device Remote Management Software platform adoption and fleet management while establishing a parallel management path to mitigate potential infrastructure delays ahead of RMS launch.
-- Designed a standardized technical feasibility checklist and formal reporting framework to evaluate vendor hardware and sensors for spec sheet compliance, power and protocol compatibility, and runtime stability, informing leadership and sales go/no-go decisions prior to engineering intake.
+- Designed a standardized technical feasibility checklist and reporting framework to evaluate vendor hardware and sensors for spec sheet compliance, power and protocol compatibility, and runtime stability, informing leadership and sales go/no-go decisions prior to engineering intake.
 - Streamlining cross-team handoffs via Agile stage workflows in Jira and building standardized product documentation, release notes, and AI-prototyped tools to accelerate internal training and reduce customer deployment errors.
 
-**Advanced Environmental Monitoring (AEM) -** ***Integration Specialist (Technical Product and Sustainment Lead)***  
+**Advanced Environmental Monitoring (AEM) -** ***Integration Specialist (Product and Sustainment Lead)***  
 ***Hybrid / Remote in Nevada City, CA | Oct 2023 – Dec 2025***
 
 - Acted as the core product and technical escalation authority for legacy municipal IoT flood warning infrastructure, driving reliability enhancements and user trust across distributed telemetry ecosystems.
