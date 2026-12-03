@@ -11,14 +11,14 @@ title: Anna Bellizzi | Resume
 ---
 
 #### PROFESSIONAL SUMMARY
-Technical Program Manager and IoT Systems Leader with 13+ years of experience steering the full product lifecycle of distributed hardware-software ecosystems, edge telemetry devices, and utility/municipal monitoring platforms. Proven track record driving multi-site customer deployments, translating field needs into Product and Deployment Requirements, leading New Product Introduction release gates, and building repeatable operating rhythms across R&D, manufacturing, and field teams.
+Technical Program Manager and IoT Systems Leader with 13+ years leading distributed hardware-software ecosystems, edge telemetry devices, and utility/municipal monitoring platforms. Proven track record driving multi-site rollouts, translating field needs into Product and Deployment Requirements, running NPI release gates, and building operating rhythms across R&D, manufacturing, and field teams.
 
 ---
 
 #### CORE COMPETENCIES AND PRODUCT SKILLS
-<b>Lifecycle and Governance:</b> Product and Deployment Requirements, NPI, Sustainment and Configuration Management, Release Notes, Feature Prioritization  
-<b>Cross-Functional Alignment:</b> R&D, Manufacturing, and Field Deployment Alignment; Multi-Site Rollouts; Technical Enablement and Training  
-<b>Domain and Tooling:</b> IoT and Distributed Telemetry; AI-Assisted Documentation and Prototyping; Agile and Waterfall Workflows (Python, SQL, Jira, Confluence, MS Office)  
+<b>Lifecycle and Governance:</b> Product and Deployment Requirements, NPI, Sustainment and Configuration Management, Release Notes  
+<b>Cross-Functional Alignment:</b> R&D, Manufacturing, and Field Deployment Alignment; Multi-Site Rollouts; Enablement and Training  
+<b>Domain and Tooling:</b> IoT and Distributed Telemetry; AI-Assisted Documentation and Prototyping; Agile and Waterfall (Python, SQL, Jira, Confluence, MS Office)  
 
 ---
 
@@ -27,39 +27,39 @@ Technical Program Manager and IoT Systems Leader with 13+ years of experience st
 ***Remote: Nevada City, CA / Chico, CA | May 2026 – Present***
 
 - Owning release governance, deliverables, and Out-of-Box Experience validation workflows for connected environmental telemetry systems serving utility, agricultural, and municipal customers.
-- Driving operational readiness for cellular device Remote Management Software platform adoption and fleet management while establishing a parallel management path to mitigate potential infrastructure delays ahead of RMS launch.
-- Designed a standardized technical feasibility checklist and reporting framework to evaluate vendor hardware and sensors for spec sheet compliance, power and protocol compatibility, and runtime stability, informing leadership and sales go/no-go decisions prior to engineering intake.
-- Streamlining cross-team handoffs via Agile stage workflows in Jira and building standardized product documentation, release notes, and AI-prototyped tools to accelerate internal training and reduce customer deployment errors.
+- Driving operational readiness for cellular device Remote Management Software adoption and fleet management while establishing a parallel path to mitigate infrastructure delays ahead of launch.
+- Designed a standardized technical feasibility checklist and reporting framework to evaluate vendor hardware and sensors for spec compliance, power and protocol compatibility, and runtime stability, informing leadership and sales go/no-go decisions prior to intake.
+- Streamlining cross-team handoffs via Agile stage workflows in Jira and building product documentation, release notes, and AI-prototyped tools to accelerate internal training and cut deployment errors.
 
 **Advanced Environmental Monitoring (AEM) -** ***Integration Specialist (Product and Sustainment Lead)***  
 ***Hybrid / Remote in Nevada City, CA | Oct 2023 – Dec 2025***
 
-- Acted as the core product and technical escalation authority for legacy municipal IoT flood warning infrastructure, driving reliability enhancements and user trust across distributed telemetry ecosystems.
+- Acted as the core product and escalation authority for legacy municipal IoT flood warning infrastructure, driving reliability and user trust across distributed telemetry ecosystems.
 - Spearheaded lifecycle recovery for a 300+ site municipal IoT flood warning network, raising operability from 30% to 70% through telemetry audits and targeted field remediation.
-- Authored structured deployment roadmaps, diagnostic punchlists, and configuration standards to guide remote field engineering crews and streamline site activation workflows.
-- Drove predictive maintenance and component lifecycle forecasting utilizing historical system telemetry trends to optimize hardware replacement schedules and minimize unnecessary field dispatches.
-- Enforced configuration governance across hardware generations to prevent drift and technical debt, partnering across engineering, manufacturing test, and deployment teams as a final release gate prior to shipment.
+- Authored deployment roadmaps, diagnostic punchlists, and configuration standards to guide remote field engineering crews and streamline site activation.
+- Drove predictive maintenance and component lifecycle forecasting from historical telemetry trends to optimize hardware replacement schedules and reduce field dispatches.
+- Enforced configuration governance across hardware generations to prevent drift and technical debt, partnering across engineering, manufacturing test, and deployment as a final release gate prior to shipment.
 
 **High Sierra Electronics, Inc. -** ***Systems Integration Specialist (Technical Product Lead)***  
 ***Grass Valley, CA | May 2017 – Oct 2023***
 
-- Directed end-to-end architecture, configuration standards, and reporting cadences (timed, event-driven, command-driven) for distributed flooded roadway system controller hierarchies across high-stakes municipal monitoring contracts.
-- Owned the hardware refresh and feature integration initiative for a next-generation IoT camera add-on product, collaborating with senior engineering to define replacement criteria and update controller specifications.
+- Directed end-to-end architecture, configuration standards, and reporting cadences (timed, event-driven, command-driven) for distributed flooded roadway controller hierarchies across municipal contracts.
+- Owned the hardware refresh and feature integration for a next-generation IoT camera add-on, partnering with senior engineering to define replacement criteria and update controller specifications.
 - Maintained formal product documentation, release artifacts, and test protocols under strict document control compliance standards.
-- Administered the Return Merchandise Authorization lifecycle program, leveraging failure analysis of deployed field instrumentation to feed actionable insights back into product design and engineering.
+- Administered the Return Merchandise Authorization lifecycle program, feeding field instrument failure analysis back into product design and engineering.
 
 **High Sierra Electronics, Inc. -** ***Data Services Technician and Platform Product Administrator***  
 ***Grass Valley, CA | Sep 2012 – May 2017***
 
 - Owned platform administration, alarm notification workflows, and customer-driven enhancements for mission-critical flood monitoring software.
-- Partnered directly with enterprise and municipal customers to translate telemetry feedback into product enhancements, troubleshoot station behavior, and validate system performance.
+- Partnered directly with enterprise and municipal customers to translate telemetry feedback into enhancements, troubleshoot station behavior, and validate performance.
 - Managed critical internal infrastructure migrations, including firewall configuration, network routing, ISP transitions, and enterprise platform rollouts.
 
 ---
 
 #### INDEPENDENT PROJECTS
 **Python RAG Prototype | 2026**  
-Built a RAG prototype in Python, implementing tokenization, embedding ranking, and context retrieval to inspect LLM behavior under the hood. Grounded my AI workflow design in the core distinction between probabilistic outputs and deterministic systems, directly shaping how I govern accuracy, validation, and risk in AI-assisted tools.
+Built a Python RAG prototype implementing tokenization, embedding ranking, and context retrieval to inspect LLM behavior under the hood. Grounded my AI workflow design in probabilistic versus deterministic behavior to govern accuracy, validation, and risk in AI-assisted tools.
 
 ---
 
