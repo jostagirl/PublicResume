@@ -59,7 +59,7 @@ Platform Operations and Managed Systems Leader with 13+ years administering, con
 
 #### INDEPENDENT PROJECTS
 **Automated Telemetry and Monitoring Pipeline | Ongoing**  
-Built and maintain an automated data ingestion and alerting pipeline integrating weather station APIs, a Linux and MySQL database, scheduled GitHub Actions workflows, and automated SMS health-check monitoring with a live mobile dashboard.
+Built and maintain an automated data ingestion and alerting pipeline integrating weather station APIs, Linux/MySQL database, scheduled GitHub Actions workflows, and automated SMS health-check monitoring with a live GitHub Pages hosted API.
 
 ---
 
