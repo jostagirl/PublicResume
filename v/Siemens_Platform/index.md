@@ -27,9 +27,9 @@ Technical Product Manager with 13+ years leading shared platform services, API i
 ***Remote: Nevada City, CA / Chico, CA | May 2026 – Present***
 
 - Owning product release governance, API integration deliverables, and staged onboarding workflows for connected cloud platforms serving utility, agricultural, and municipal customers.
-- Driving operational readiness for cloud Remote Management Software adoption and fleet administration while establishing a parallel path to mitigate infrastructure delays ahead of general availability.
-- Designed a standardized technical feasibility checklist and reporting framework to evaluate third-party partner integrations for specification compliance, data synchronization, and runtime stability.
-- Streamlining cross-team delivery via Agile stage workflows in Jira and GitHub while building AI-prototyped validation tools, release documentation, and guardrails to improve data quality and user adoption.
+- Driving operational readiness for cloud Remote Management Software adoption for fleet management while establishing a parallel path to mitigate infrastructure delays ahead of general availability.
+- Designed a standardized technical feasibility checklist and reporting framework to evaluate third-party integrations for specification compliance, data synchronization, and runtime stability.
+- Streamlining cross-team delivery via Agile stage workflows in Jira while building AI-prototyped validation tools, release documentation, and guardrails to improve data quality and user adoption.
 
 **Advanced Environmental Monitoring (AEM) -** ***Integration Specialist (Product and Sustainment Lead)***  
 ***Hybrid / Remote in Nevada City, CA | Oct 2023 – Dec 2025***
@@ -44,8 +44,8 @@ Technical Product Manager with 13+ years leading shared platform services, API i
 ***Grass Valley, CA | May 2017 – Oct 2023***
 
 - Directed end-to-end platform architecture, integration standards, and automated routing workflows (timed, event-driven, command-driven) across municipal and infrastructure deployments.
-- Designed and implemented a standardized Return Merchandise Authorization workflow integrated directly into the company's new ERP system, aligning failure-code tracking and field service operations with enterprise reporting.
-- Owned the platform refresh and feature integration for a next-generation connected camera module, partnering with engineering to define API/device requirements and update system specifications.
+- Designed and implemented a standardized Return Merchandise Authorization workflow integrated directly into the company's new ERP system, aligning failure tracking and field service operations with enterprise reporting.
+- Owned the platform refresh and feature integration for a next-generation connected IoT device, partnering with engineering to define requirements and update system specifications.
 - Maintained formal operational documentation, release artifacts, and test protocols under strict document control compliance standards.
 
 **High Sierra Electronics, Inc. -** ***Data Services Technician and Platform Product Administrator***  
