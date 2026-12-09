@@ -38,8 +38,8 @@ Technical Product Manager with 13+ years leading shared platform services, API i
 * Managed platform administration, automated subscriber notifications, customer-driven enhancements, and internal IT infrastructure (firewalls, routing, backups, ISP transitions).
 
 ### INDEPENDENT PROJECTS
-* **Automated Telemetry and Monitoring Pipeline | Ongoing:** Built a data ingestion and alerting pipeline using weather APIs, Linux/MySQL, GitHub Actions, SMS health checks, and a live GitHub Pages API.
-* **AI-Assisted Retrieval and Evaluation Prototype | 2026:** Built a Python RAG prototype for pump maintenance logs using chunking, embeddings, and similarity ranking to evaluate retrieval tuning and output behavior.
+**Automated Telemetry and Monitoring Pipeline | Ongoing:** Built a data ingestion and alerting pipeline using weather APIs, Linux/MySQL, GitHub Actions, SMS health checks, and a live GitHub Pages API.  
+**AI-Assisted Retrieval and Evaluation Prototype | 2026:** Built a Python RAG prototype for pump maintenance logs using chunking, embeddings, and similarity ranking to evaluate retrieval tuning and output behavior.
 
 ### EDUCATION AND CERTIFICATIONS
 * **B.S., Computer Science** - California State University, Monterey Bay
