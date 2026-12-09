@@ -44,7 +44,7 @@ Technical Product Manager with 13+ years leading shared platform services, API i
 ***Grass Valley, CA | May 2017 – Oct 2023***
 
 - Directed end-to-end platform architecture, integration standards, and automated routing workflows (timed, event-driven, command-driven) across municipal and infrastructure deployments.
-- Designed and implemented a standardized Return Merchandise Authorization workflow integrated directly into the company's new ERP system, aligning failure tracking and field service operations with enterprise reporting.
+- Researched repair return workflows across 7 business units to align on a unified process, adapting prior RMA design experience and selecting an integration path into the shared ERP software platform.
 - Owned the platform refresh and feature integration for a next-generation connected IoT device, partnering with engineering to define requirements and update system specifications.
 - Maintained formal operational documentation, release artifacts, and test protocols under strict document control compliance standards.
 
@@ -62,7 +62,7 @@ Technical Product Manager with 13+ years leading shared platform services, API i
 Built and maintain an automated data ingestion and alerting pipeline integrating weather station APIs, Linux/MySQL database, scheduled GitHub Actions workflows, and automated SMS health-check monitoring with a live GitHub Pages hosted API.
 
 **AI-Assisted Retrieval and Evaluation Prototype | 2026**  
-Developed a Python retrieval-augmented generation (RAG) and deterministic evaluation prototype using vector embeddings and structured guardrails to query technical maintenance logs and validate output accuracy.
+Built a Python retrieval-augmented generation (RAG) prototype for pump maintenance logs using chunking, embeddings, and similarity ranking to evaluate retrieval tuning and model output behavior.
 
 ---
 
