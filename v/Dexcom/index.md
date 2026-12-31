@@ -1,8 +1,15 @@
-# Anna Bellizzi
+---
+title: Anna Bellizzi | Resume
+---
+<h2>Anna Bellizzi</h2>
 
-**Connected systems and product operations lead | IoT telemetry, hardware-software integration, and sustainment**
+<strong>Connected systems and product operations lead | IoT telemetry, hardware-software integration, and sustainment</strong><br/>
+Nevada City, CA<br/>
+<a href="https://www.linkedin.com/in/anna-bellizzi/">linkedin.com/in/anna-bellizzi</a> | Anna.L.Bellizzi@gmail.com | 415-203-7508
 
-Nevada City, CA | 415-203-7508 | Anna.L.Bellizzi@gmail.com | [linkedin.com/in/anna-bellizzi](https://www.linkedin.com/in/anna-bellizzi/)
+<div class="resume-updated-sticky"><b>Updated December 2026</b></div>
+
+---
 
 ## Professional summary
 
@@ -16,7 +23,7 @@ Hybrid technical product and systems lead with 13+ years bridging R&D, manufactu
 
 * **Quality, reliability, and escalation:** Tier 3 and top-level escalation lead, root-cause and failure analysis, RMA lifecycle overhaul, automated pass/fail testing and traceability, and predictive maintenance
 
-* **Cross-functional and technical tooling:** R&D, manufacturing, and service alignment, customer discovery, technical training, Python, SQL, cellular networking, firewalls and routing, Jira, Confluence, NetSuite, and Agile/Scrum
+* **Cross-functional and technical tooling:** R&D, manufacturing, and service alignment, customer discovery, technical training, Python, SQL, cellular networking, Bluetooth integration, Jira, Confluence, NetSuite, and Agile/Scrum
 
 ## Professional experience
 
